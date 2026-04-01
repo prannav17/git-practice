@@ -1,1 +1,2 @@
-This is change from main branch
+
+This is resolved version (main + feature)
